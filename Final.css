@@ -1,0 +1,208 @@
+
+/* GENERAL STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f8f6f1;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* HEADER AND NAVIGATION */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #e8dfd2;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #594735;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b47c52;
+}
+
+/* HOME HERO */
+.hero {
+    position: relative;
+    height: 430px;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 25px;
+    width: 80%;
+}
+
+.hero-text h1 {
+    font-size: 38px;
+}
+
+/* DESTINATION CARDS */
+.destinations {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 30px 8%;
+}
+
+.destination-card {
+    text-align: center;
+    background-color: white;
+    padding-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.destination-card h2 {
+    margin-top: 12px;
+    font-size: 27px;
+}
+
+.destination-card p {
+    padding: 5px 15px;
+}
+
+/* COUNTRY PAGES */
+.country-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.country-page h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+    color: #594735;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+}
+
+/* COUNTRY IMAGES */
+.country-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.country-images img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* COUNTRY INFORMATION */
+.country-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: left;
+}
+
+.country-info article {
+    padding: 25px;
+    background-color: #e8dfd2;
+    min-height: 190px;
+}
+
+.country-info h2 {
+    margin-bottom: 12px;
+    color: #594735;
+}
+
+.country-info ul {
+    padding-left: 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #594735;
+    color: white;
+    margin-top: 20px;
+}
+
+footer a {
+    color: white;
+    margin: 5px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        height: 300px;
+    }
+
+    .hero-text h1 {
+        font-size: 27px;
+    }
+
+    .destinations,
+    .country-images,
+    .country-info {
+        grid-template-columns: 1fr;
+    }
+
+    .country-images img {
+        height: 230px;
+    }
+}
