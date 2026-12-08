@@ -1,208 +1,147 @@
+:root {
+    --primary-color: #1B3B5A;
+    --secondary-color: #D96B43;
+    --bg-color: #F8F5F0;
+    --text-color: #24292E;    
+    --white-color: #FFFFFF;
+}
 
-/* GENERAL STYLE */
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
-    font-family: Georgia, serif;
-    background-color: #f8f6f1;
-    color: #333;
-    line-height: 1.6;
+    font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.5;
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
+.page-sheet {
+    max-width: 780px;
+    margin: 28px auto;
+    background-color: var(--white-color);
+    padding: 28px 34px 36px;
+    border: 2px solid var(--primary-color);
+    box-shadow: 0 4px 14px rgba(27, 59, 90, 0.1);
 }
 
-/* HEADER AND NAVIGATION */
-header {
+
+.top-nav {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
-    padding: 20px 8%;
-    background-color: #e8dfd2;
-}
-
-.logo {
-    font-size: 25px;
+    gap: 16px;
+    font-size: 1.2rem;
     font-weight: bold;
-    color: #594735;
+    padding-bottom: 12px;
+    border-bottom: 2.5px solid var(--secondary-color);
+    margin-bottom: 22px;
 }
 
-nav {
-    display: flex;
-    gap: 25px;
+.top-nav a {
+    text-decoration: none;
+    color: var(--primary-color);
 }
 
-nav a {
-    font-size: 16px;
-    font-weight: bold;
+.top-nav a:hover {
+    color: var(--secondary-color);
 }
 
-nav a:hover {
-    color: #b47c52;
+.top-nav span {
+    color: var(--secondary-color);
 }
 
-/* HOME HERO */
-.hero {
+
+.sub-header {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    text-align: center;
+    font-size: 1.85rem;
+    color: var(--primary-color);
+    padding-bottom: 10px;
+    border-bottom: 2.5px solid var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+
+.big-photo-box {
     position: relative;
-    height: 430px;
+    width: 100%;
+    height: 290px;
+    border: 1.5px solid var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
     overflow: hidden;
+    background-color: var(--bg-color);
 }
 
-.hero img {
+.big-photo-box img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-.hero-text {
+
+.two-col-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-left: 1.5px solid var(--primary-color);
+    border-right: 1.5px solid var(--primary-color);
+    border-bottom: 1.5px solid var(--primary-color);
+}
+
+.half-box {
+    position: relative;
+    height: 195px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--text-color);
+    overflow: hidden;
+    background-color: var(--bg-color);
+}
+
+.half-box:first-child {
+    border-right: 1.5px solid var(--primary-color);
+}
+
+.half-box img {
     position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    color: white;
-    background-color: rgba(0, 0, 0, 0.4);
-    padding: 25px;
-    width: 80%;
-}
-
-.hero-text h1 {
-    font-size: 38px;
-}
-
-/* DESTINATION CARDS */
-.destinations {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    padding: 30px 8%;
-}
-
-.destination-card {
-    text-align: center;
-    background-color: white;
-    padding-bottom: 20px;
-    border: 1px solid #ddd;
-}
-
-.destination-card img {
+    inset: 0;
     width: 100%;
-    height: 260px;
+    height: 100%;
     object-fit: cover;
 }
 
-.destination-card h2 {
-    margin-top: 12px;
-    font-size: 27px;
+
+.bottom-info-box {
+    border-left: 1.5px solid var(--primary-color);
+    border-right: 1.5px solid var(--primary-color);
+    border-bottom: 1.5px solid var(--primary-color);
+    background-color: var(--bg-color);
+    min-height: 155px;
+    padding: 18px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
-.destination-card p {
-    padding: 5px 15px;
-}
-
-/* COUNTRY PAGES */
-.country-page {
-    max-width: 1100px;
-    margin: auto;
-    padding: 35px 25px;
+.bottom-title {
+    font-family: 'Georgia', 'Times New Roman', serif;
     text-align: center;
+    font-size: 1.35rem;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
 }
 
-.country-page h1 {
-    font-size: 38px;
-    margin-bottom: 5px;
-    color: #594735;
-}
-
-.subtitle {
-    margin-bottom: 25px;
-}
-
-/* COUNTRY IMAGES */
-.country-images {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    margin-bottom: 30px;
-}
-
-.country-images img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-}
-
-/* COUNTRY INFORMATION */
-.country-info {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    text-align: left;
-}
-
-.country-info article {
-    padding: 25px;
-    background-color: #e8dfd2;
-    min-height: 190px;
-}
-
-.country-info h2 {
-    margin-bottom: 12px;
-    color: #594735;
-}
-
-.country-info ul {
-    padding-left: 20px;
-}
-
-/* FOOTER */
-footer {
-    text-align: center;
-    padding: 25px;
-    background-color: #594735;
-    color: white;
-    margin-top: 20px;
-}
-
-footer a {
-    color: white;
-    margin: 5px;
-}
-
-/* RESPONSIVE DESIGN */
-@media (max-width: 650px) {
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav {
-        gap: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .hero {
-        height: 300px;
-    }
-
-    .hero-text h1 {
-        font-size: 27px;
-    }
-
-    .destinations,
-    .country-images,
-    .country-info {
-        grid-template-columns: 1fr;
-    }
-
-    .country-images img {
-        height: 230px;
-    }
+.contact-lines,
+.tips-text {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--text-color);
 }
